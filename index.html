@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardshells Tax</title>
+    <meta name="description" content="Simple tax and bookkeeping solutions">
+    <meta name="keywords" content="Hardshells, tax, services, accounting, bookkeeping, cfo services, project based assistance">
+    <link rel="stylesheet" href="/src/styles.css">
+    <link rel="canonical" href="https://hardshellstax.com/index.html">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="font-sans antialiased text-gray-800 bg-white selection:bg-[#F8B80D]/40 selection:text-gray-900">
+    <nav class="bg-white/90 supports-[backdrop-filter]:bg-white/75 backdrop-blur shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <img src="logo.svg" alt="Hardshells Logo" class="h-10 w-auto">
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="nav-link text-gray-700 hover:text-[#2a3f4f] px-3 py-2 text-sm font-medium">Services</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-[#2a3f4f] px-3 py-2 text-sm font-medium">About</a>
+                    <a href="#testimonials" class="nav-link text-gray-700 hover:text-[#2a3f4f] px-3 py-2 text-sm font-medium">Testimonials</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-[#2a3f4f] px-3 py-2 text-sm font-medium">Contact</a>
+                    <a href="#contact" class="bg-[#3C596E] hover:bg-[#2a3f4f] text-white px-4 py-2 rounded-md text-sm font-medium transition duration-300">Get Started</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-500 hover:text-[#2a3f4f] focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2a3f4f] hover:bg-gray-50">Services</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2a3f4f] hover:bg-gray-50">About</a>
+                <a href="#testimonials" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2a3f4f] hover:bg-gray-50">Testimonials</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2a3f4f] hover:bg-gray-50">Contact</a>
+                <a href="#contact" class="block w-full text-center bg-[#3C596E] text-white px-3 py-2 rounded-md text-base font-medium hover:bg-[#2a3f4f]">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative isolate" data-animate="hero">
+        <div class="relative text-white bg-[url('/bg-hero.png')] bg-cover bg-center bg-no-repeat min-h-screen md:shrink-0 object-cover sm:max-h-none">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/45 to-black/50"></div>
+            <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-[#F8B80D]/20 blur-3xl"></div>
+            <div class="absolute -bottom-24 -right-24 h-96 w-96 rounded-full bg-[#3C596E]/30 blur-3xl"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+                <div class="md:flex items-center">
+                    <div class="md:w-1/2 mb-10 md:mb-0">
+                        <h1 data-hero="headline" class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+                            Tax &amp; Bookkeeping <br>Solutions That <span class="text-[#F8B80D]">Protect Your Business</span>
+                        </h1>
+                        <p data-hero="subhead" class="text-lg md:text-3xl text-white mb-8">
+                            We provide robust financial services to shield your business from tax headaches and keep your books in perfect order.
+                        </p>
+                        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                            <a href="#contact" data-hero="cta" class="bg-white text-[#3C596E] hover:bg-blue-50 px-6 py-3 rounded-md text-lg font-semibold transition duration-300 text-center shadow-lg shadow-black/20">Get Free Consultation</a>
+                            <a href="#services" data-hero="cta" class="border-2 border-white/80 text-white hover:bg-white hover:text-[#3C596E] px-6 py-3 rounded-md text-lg font-semibold transition duration-300 text-center">Our Services</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="marquee-container max-w-7xl mx-auto my-5 px-4 sm:px-6 lg:px-8" data-animate="section">
+        <p class="text-center text-gray-500 mb-8 text-2xl" data-reveal-child>Powering businesses with</p>
+        <div class="marquee-track">
+            <div class="marquee-duplicate">
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/gusto-logo.png" alt="Gusto">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Intuit_QuickBooks_logo.svg/2560px-Intuit_QuickBooks_logo.svg.png" alt="QuickBooks">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Bill.com_Logo_2019.png" alt="Bill.com" class="max-h-9">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopify_logo_2018.svg/2560px-Shopify_logo_2018.svg.png" alt="Shopify">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Xero-logo-hires-RGB.png" alt="Xero">
+                <img src="https://i.pcmag.com/imagery/reviews/07C4lx1NGoQdd8ARLd39Rxf-7.fit_lim.size_1050x591.v1569477982.jpg" alt="Expensify" class="min-h-12">
+                <img src="https://s3-us-west-1.amazonaws.com/partnerpage.prod/media/directories/images/4792b274-8b85-4d83-852b-c9ebde1b8f27/e4cc6fa1-737b-432e-8e00-13e51e18a79e.png" alt="GoodShuffle">
+                <img src="https://purepng.com/public/uploads/large/purepng.com-adp-logologobrand-logoiconslogos-251519938456g5qfm.png" alt="ADP">
+                <img src="https://offers.ctrhcm.com/hubfs/CTR%20-%20HR.png" alt="CTR Payroll">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Zoho-logo.png" alt="Zoho">
+                <img src="https://1000logos.net/wp-content/uploads/2022/03/NetSuite-Logo.png" alt="NetSuite">
+                <img src="https://companieslogo.com/img/orig/PYCR_BIG-4d6648b8.png?t=1720244493" alt="Paycor">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Wave_logo_RGB.png" alt="Wave">
+            </div>
+            <div class="marquee-duplicate">
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/gusto-logo.png" alt="Gusto">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Intuit_QuickBooks_logo.svg/2560px-Intuit_QuickBooks_logo.svg.png" alt="QuickBooks">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Bill.com_Logo_2019.png" alt="Bill.com" class="max-h-9">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopify_logo_2018.svg/2560px-Shopify_logo_2018.svg.png" alt="Shopify">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Xero-logo-hires-RGB.png" alt="Xero">
+                <img src="https://i.pcmag.com/imagery/reviews/07C4lx1NGoQdd8ARLd39Rxf-7.fit_lim.size_1050x591.v1569477982.jpg" alt="Expensify">
+                <img src="https://s3-us-west-1.amazonaws.com/partnerpage.prod/media/directories/images/4792b274-8b85-4d83-852b-c9ebde1b8f27/e4cc6fa1-737b-432e-8e00-13e51e18a79e.png" alt="GoodShuffle">
+                <img src="https://purepng.com/public/uploads/large/purepng.com-adp-logologobrand-logoiconslogos-251519938456g5qfm.png" alt="ADP">
+                <img src="https://offers.ctrhcm.com/hubfs/CTR%20-%20HR.png" alt="CTR Payroll">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Zoho-logo.png" alt="Zoho">
+                <img src="https://1000logos.net/wp-content/uploads/2022/03/NetSuite-Logo.png" alt="NetSuite">
+                <img src="https://companieslogo.com/img/orig/PYCR_BIG-4d6648b8.png?t=1720244493" alt="Paycor">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Wave_logo_RGB.png" alt="Wave">
+            </div>
+        </div>
+    </div>
+
+    <section id="services" class="py-20 bg-white" data-animate="section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-reveal-child>
+                <span class="text-[#3C596E] font-semibold tracking-wide">OUR SERVICES</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-4">Comprehensive Financial Solutions</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">We offer a full suite of tax and bookkeeping services designed to protect your business and maximize your financial potential.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div data-animate="card" class="service-card bg-white rounded-xl shadow-md overflow-hidden p-8 transition duration-300 border border-gray-100">
+                    <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-file-invoice-dollar text-[#3C596E] text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Tax Preparation</h3>
+                    <p class="text-gray-600 mb-4">Expert tax preparation services to ensure compliance and maximize your deductions.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Individual Federal and State tax returns</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Company Federal and State tax returns</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>State registrations</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Company Registrations</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Annual report filing</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-[#3C596E] font-medium hover:text-[#31495a] inline-flex items-center">
+                        Learn more
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <div data-animate="card" class="service-card bg-white rounded-xl shadow-md overflow-hidden p-8 transition duration-300 border border-gray-100">
+                    <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-calculator text-[#3C596E] text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Bookkeeping</h3>
+                    <p class="text-gray-600 mb-4">Accurate and timely bookkeeping services to keep your financial records impeccable.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Accounts Payable/Accounts Receivable</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Bank and credit card reconciliations</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Expense reimbursement management</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Monthly financial reports</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Discussions with Management</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-[#3C596E] font-medium hover:text-[#31495a] inline-flex items-center">
+                        Learn more
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <div data-animate="card" class="service-card bg-white rounded-xl shadow-md overflow-hidden p-8 transition duration-300 border border-gray-100">
+                    <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-[#3C596E] text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">CFO Services</h3>
+                    <p class="text-gray-600 mb-4">Strategic financial advice to help your business grow and thrive in any economic climate.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Budgeting &amp; Forecasting</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Financing &amp; Factoring</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Credit Management</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Cash Flow Analysis</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Financial Due Diligence</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-[#3C596E] font-medium hover:text-[#31495a] inline-flex items-center">
+                        Learn more
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <div data-animate="card" class="service-card bg-white rounded-xl shadow-md overflow-hidden p-8 transition duration-300 border border-gray-100">
+                    <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-folder-open text-[#3C596E] text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Project Based Assistance</h3>
+                    <p class="text-gray-600 mb-4">Targeted financial support tailored to your specific one-time or ongoing operational needs.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Software Setup</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Accounting Cleanup and Catchup</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Pending Bank Reconciliations</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Audit Preparation &amp; Support</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Policy &amp; Process Reformation</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-[#3C596E] font-medium hover:text-[#31495a] inline-flex items-center">
+                        Learn more
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gray-50 overflow-visible" data-animate="section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row">
+            <div class="md:w-1/2 md:pl-12">
+                <span class="text-[#3C596E] font-semibold">ABOUT US</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-6">Your Trusted Financial Partners</h2>
+                <p class="text-lg text-gray-600 mb-6">
+                    At Hardshells, we believe in building strong financial foundations for businesses of all sizes. Our team of certified professionals brings decades of combined experience to provide you with the highest quality tax and bookkeeping services.
+                </p>
+
+                <div class="mb-8">
+                    <div class="flex items-start mb-4">
+                        <div class="bg-[#dbe3e8] p-2 aspect-square w-9 h-9 flex justify-center items-center rounded-full mr-4">
+                            <i class="fas fa-shield-alt text-[#3C596E]"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Protection First</h4>
+                            <p class="text-gray-600">We prioritize safeguarding your financial interests with meticulous attention to detail.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start mb-4">
+                        <div class="bg-[#dbe3e8] p-2 aspect-square w-9 h-9 flex justify-center items-center rounded-full mr-4">
+                            <i class="fas fa-lightbulb text-[#3C596E]"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Strategic Insight</h4>
+                            <p class="text-gray-600">Beyond numbers, we provide actionable insights to help your business grow.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-[#dbe3e8] p-2 aspect-square w-9 h-9 flex justify-center items-center rounded-full mr-4">
+                            <i class="fas fa-handshake text-[#3C596E]"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Long-term Partnership</h4>
+                            <p class="text-gray-600">We're committed to being your financial partners for the long haul.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center">
+                    <div class="mr-6">
+                        <div class="text-3xl font-bold text-[#3C596E] hover:text-[#2f4757] transition-colors">15+</div>
+                        <div class="text-gray-600">Years Experience</div>
+                    </div>
+                    <div class="mr-6">
+                        <div class="text-3xl font-bold text-[#3C596E] hover:text-[#2f4757] transition-colors">500+</div>
+                        <div class="text-gray-600">Happy Clients</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-[#3C596E] hover:text-[#2f4757] transition-colors">100%</div>
+                        <div class="text-gray-600">Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+            <div class="m-10 flex items-center md:w-1/2 md:pl-12">
+                <img src="https://media.istockphoto.com/id/1446220347/photo/lets-brainstorm-this.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=6Mkgh0J7zl9Uww1sqaNzWufXPXoi2DFFBnXYUI783R0=" alt="Accounting Team" class="self-center rounded-md">
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-20 px-4 md:px-12 bg-[#3C596E] text-white" data-animate="section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-blue-200 font-semibold">TESTIMONIALS</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">What Our Clients Say</h2>
+                <p class="text-lg text-blue-100 max-w-3xl mx-auto">Don't just take our word for it - hear from businesses we've helped achieve financial clarity and success.</p>
+            </div>
+            <div class="relative w-full max-w-6xl mx-auto py-5">
+                <div class="relative w-full max-w-6xl mx-auto py-12">
+                    <div class="overflow-hidden w-full">
+                        <div id="slider" class="flex gap-3 transition-transform duration-500 ease-in-out will-change-transform">
+                            <div class="testimonial-card rounded-lg p-8 border border-[#6290b1] w-full md:w-[calc((100%-1.5rem)/3)] flex-shrink-0">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 rounded-full bg-[#3C596E] flex items-center justify-center text-xl font-bold mr-4">RW</div>
+                                    <div>
+                                        <h4 class="font-bold">Reed Wells</h4>
+                                        <p class="text-blue-200 text-sm">Store Owner</p>
+                                    </div>
+                                </div>
+                                <p class="mb-6">“They get how seasonal businesses operate and tailored a plan that keeps me ahead. Their clear advice and rapid responses have helped me thrive financially.”</p>
+                                <div class="flex text-yellow-300">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card rounded-lg p-8 border border-[#6290b1] w-full md:w-[calc((100%-1.5rem)/3)] flex-shrink-0">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 rounded-full bg-[#3C596E] flex items-center justify-center text-xl font-bold mr-4">CF</div>
+                                    <div>
+                                        <h4 class="font-bold">Caleb Frazier</h4>
+                                        <p class="text-blue-200 text-sm">Company Owner</p>
+                                    </div>
+                                </div>
+                                <p class="mb-6">“They know the ins and outs of small business finances and built a strategy that fit my goals. Their insights and fast support have boosted my bottom line.”</p>
+                                <div class="flex text-yellow-300">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card rounded-lg p-8 border border-[#6290b1] w-full md:w-[calc((100%-1.5rem)/3)] flex-shrink-0">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 rounded-full bg-[#3C596E] flex items-center justify-center text-xl font-bold mr-4">AR</div>
+                                    <div>
+                                        <h4 class="font-bold">Abby Raymond</h4>
+                                        <p class="text-blue-200 text-sm">Manager</p>
+                                    </div>
+                                </div>
+                                <p class="mb-6">“They grasp the complexities of freelance income and crafted a tax plan that works for me. Their guidance and responsiveness have saved me a fortune.”</p>
+                                <div class="flex text-yellow-300">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card rounded-lg p-8 border border-[#6290b1] w-full md:w-[calc((100%-1.5rem)/3)] flex-shrink-0">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 rounded-full bg-[#3C596E] flex items-center justify-center text-xl font-bold mr-4">LL</div>
+                                    <div>
+                                        <h4 class="font-bold">Lucas Lee</h4>
+                                        <p class="text-blue-200 text-sm">Store Owner</p>
+                                    </div>
+                                </div>
+                                <p class="mb-6">“They understand the pressures of running a retail store and designed a system that keeps me organized. Their expertise and quick replies have made a huge impact.”</p>
+                                <div class="flex text-yellow-300">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card rounded-lg p-8 border border-[#6290b1] w-full md:w-[calc((100%-1.5rem)/3)] flex-shrink-0">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 rounded-full bg-[#3C596E] flex items-center justify-center text-xl font-bold mr-4">KP</div>
+                                    <div>
+                                        <h4 class="font-bold">Kevin Peters</h4>
+                                        <p class="text-blue-200 text-sm">Doctor</p>
+                                    </div>
+                                </div>
+                                <p class="mb-6">“They’re familiar with the unique needs of medical professionals and set up a structure that protects my earnings. Their smart advice and fast action have paid off.”</p>
+                                <div class="flex text-yellow-300">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="prev" aria-label="Previous testimonial" class="absolute top-1/2 -translate-y-1/2 -left-4 z-10 bg-white rounded-full shadow-md p-2 text-black opacity-0 md:opacity-50 hover:opacity-100 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                        </svg>
+                    </button>
+                    <button id="next" aria-label="Next testimonial" class="absolute top-1/2 -translate-y-1/2 -right-4 z-10 bg-white rounded-full shadow-md p-2 text-black opacity-0 md:opacity-50 hover:opacity-100 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+
+                    <div id="dots" class="flex justify-center mt-4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-900 text-white" data-animate="section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Simplify Your Finances?</h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto mb-10">Schedule a free consultation with one of our financial experts today and discover how we can help protect and grow your business.</p>
+            <a href="#contact" class="bg-[#F4BB2A] hover:bg-[#d6a425] text-white px-8 py-4 rounded-md text-lg font-semibold transition duration-300 inline-block">Get Your Free Consultation</a>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white" data-animate="section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-12">
+                <div class="mb-12 lg:mb-0">
+                    <span class="text-[#3C596E] font-semibold">CONTACT US</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-6">Get In Touch</h2>
+                    <p class="text-lg text-gray-600 mb-8">Have questions about our services or ready to get started? Reach out to our team - we're happy to help!</p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4 w-10 h-10 flex justify-center items-center">
+                                <i class="fas fa-envelope text-[#3C596E]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-1">Email Us</h4>
+                                <p class="text-gray-600">hello@hardshells.com<br>support@hardshells.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4 w-10 h-10 flex justify-center items-center">
+                                <i class="fas fa-phone-alt text-[#3C596E]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-1">Call Us</h4>
+                                <p class="text-gray-600">(469) 662 4330<br>Mon-Fri, 9am-5pm CST</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10">
+                        <h4 class="font-bold text-gray-900 mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" aria-label="Facebook" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-[#3C596E] hover:bg-blue-200 transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" aria-label="Twitter" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-[#3C596E] hover:bg-blue-200 transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" aria-label="LinkedIn" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-[#3C596E] hover:bg-blue-200 transition">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" aria-label="Instagram" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-[#3C596E] hover:bg-blue-200 transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 shadow-md">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
+                    <form id="myForm" target="_blank" action="https://formsubmit.co/hardik@hardshells.com" method="POST">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#3C596E] focus:border-transparent" placeholder="John Doe" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#3C596E] focus:border-transparent" placeholder="john@example.com">
+                        </div>
+                        <div class="mb-6">
+                            <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone number" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#3C596E] focus:border-transparent" placeholder="(123) 456-7890">
+                        </div>
+                        <div class="mb-6">
+                            <label for="service" class="block text-gray-700 font-medium mb-2">Service Interested In</label>
+                            <select id="service" name="selection" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#3C596E] focus:border-transparent">
+                                <option value="">Select a service</option>
+                                <option value="tax">Tax Preparation</option>
+                                <option value="bookkeeping">Bookkeeping</option>
+                                <option value="advisory">Financial Advisory</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" rows="4" name="message" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#3C596E] focus:border-transparent" placeholder="Tell us about your financial needs..."></textarea>
+                        </div>
+                        <button type="submit" id="submit" class="w-full bg-[#3C596E] hover:bg-[#31495a] text-white px-6 py-3 rounded-md text-lg font-semibold transition duration-300">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-100 text-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="logo.svg" alt="Hardshells Logo" class="h-10 w-auto">
+                    </div>
+                    <p class="text-gray-900">Protecting your financial future with expert tax and bookkeeping services.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-gray-800 transition">Tax Preparation</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-800 transition">Bookkeeping</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-800 transition">Financial Advisory</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-800 transition">Payroll Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-600 hover:text-gray-800 transition">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-600 hover:text-gray-800">Home</a></li>
+                        <li><a href="#services" class="text-gray-600 hover:text-gray-800">Services</a></li>
+                        <li><a href="#about" class="text-gray-600 hover:text-gray-800">About Us</a></li>
+                        <li><a href="#testimonials" class="text-gray-600 hover:text-gray-800">Testimonials</a></li>
+                        <li><a href="#contact" class="text-gray-600 hover:text-gray-800">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-800 mb-4 md:mb-0">© 2025 Hardshells. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" aria-label="Facebook" class="text-gray-600 hover:text-gray-800 transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="text-gray-600 hover:text-gray-800 transition">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn" class="text-gray-600 hover:text-gray-800 transition">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="text-gray-600 hover:text-gray-800 transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
